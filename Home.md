@@ -178,7 +178,7 @@ Many steps have parameters or thresholds that control their behavior. In general
     * *Minimum Score*: minimum acceptable bit-score (default 20).
     * *Maximum Hits*: maximum number of hits to report per sequence (default: 5).
     * *Minimum Length*: minimum match length for a hit (default:60 aa)
-    * *Maximum  E-value*: maximum expectation value for a hit (default: 0.000001). This represents the probability that an match equally as good as the one observed could happen by random chance. Highly dependant on database size.
+    * *Maximum E-value*: maximum expectation value for a hit (default: 0.000001). This represents the probability that an match equally as good as the one observed could happen by random chance. Highly dependant on database size.
 
 Functional Bit-score ratio and E-value default thresholds were motivated by the following papers:
 
