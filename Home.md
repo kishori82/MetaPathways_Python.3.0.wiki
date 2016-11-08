@@ -2,7 +2,7 @@
 
 ![MetaPathways Logo](http://i.imgur.com/knn8bBb.png)
 
-Welcome to the MetaPathways v2.5 wiki! Here we have a knowledge base detailing installation, usage, example use cases, known issues, and academic references to learn more details about the methods used.
+Welcome to the MetaPathways v3.0 wiki! Here we have a knowledge base detailing installation, usage, example use cases, known issues, and academic references to learn more details about the methods used.
 
 **Note:** If you find any inconsistencies with this document, have questions, or have found additional installation and usage bugs, please [raise an issue on GitHub](https://github.com/hallamlab/metapathways2/issues).
 
@@ -18,7 +18,7 @@ Welcome to the MetaPathways v2.5 wiki! Here we have a knowledge base detailing i
 
 ## Overview
 
-MetaPathways v2.5 is a meta'omic analysis pipeline for the annotation and analysis for environmental sequence information. This release has a number of improvements over [our previous pipeline](https://github.com/hallamlab/metapathways), including:
+MetaPathways v3.0 is a meta'omic analysis pipeline for the annotation and analysis for environmental sequence information. This release has a number of improvements over [our previous pipeline](https://github.com/hallamlab/metapathways), including:
 
 * a **graphical user interface (GUI)** for easier setup and process monitoring
 * **interactive data visualization and data query** via a custom Knowledge Engine data structure
